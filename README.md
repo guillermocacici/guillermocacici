@@ -22,6 +22,19 @@ A growing portfolio of applied quant projects, each with reproducible code and a
 - Risk analytics toolkit: VaR, CVaR, drawdown and stress testing
 - Event-driven backtester with realistic slippage and cost models
 
+## Roadmap
+Each project will include reproducible code and a short write-up covering the method, results and limitations.
+
+**In progress**
+- [ ] Position sizing and risk framework: volatility targeting, fractional Kelly and risk budgeting
+- [ ] Cross-asset systematic macro strategy: trend, carry and value, with realistic costs
+
+**Planned**
+- [ ] Portfolio construction lab: mean-variance, risk parity and HRP
+- [ ] Event-driven backtester with slippage and cost models
+- [ ] Risk analytics toolkit: VaR, CVaR, drawdown and stress testing
+- [ ] Market regime detection on cross-asset and macro data
+
 ### Toolbox
 - **Python**: pandas, NumPy, statsmodels, scikit-learn
 - **Currently learning**: C++ for performance-critical and low-latency quant work.
