@@ -17,6 +17,10 @@ A growing portfolio of applied quant projects, each with reproducible code and a
 - Market regime detection on cross-asset and macro data
 - Yield-curve decomposition and a rates-based macro signal
 - Portfolio-construction lab (mean-variance, risk parity, HRP)
+- Portfolio rebalancing engine: calendar vs threshold rebalancing, with turnover and transaction-cost trade-offs
+- Position sizing and risk framework: volatility targeting, fractional-Kelly and risk budgeting across positions
+- Risk analytics toolkit: VaR, CVaR, drawdown and stress testing
+- Event-driven backtester with realistic slippage and cost models
 
 ### Toolbox
 - **Python**: pandas, NumPy, statsmodels, scikit-learn
@@ -26,7 +30,7 @@ A growing portfolio of applied quant projects, each with reproducible code and a
 - **Data**: public market and macroeconomic sources (e.g. FRED)
 
 ### Credentials
-BSc Economics · Currently Enrolled in CFA Level III candidate - FRM Part II - CMT Level III candidate · ARPM Program 
+BSc Economics · CFA Level III candidate · FRM Part II candidate · CMT Level III candidate · ARPM Program (currently enrolled)
 
 ### Elsewhere
 - LinkedIn: https://www.linkedin.com/in/guillermojosécacici
