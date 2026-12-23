@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi there, I'm Guillermo Cacici
 
-<!--
-**guillermocacici/guillermocacici** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring quant researcher and systematic trader.** Building the depth to earn a seat on a quantitative team, and the track record to back it.
 
-Here are some ideas to get you started:
+This is where I build in the open. Explore the repos for applied quant projects, research notes and work in progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus
+Systematic, quantitative research across asset classes, with a particular pull toward macro. I build rules-based, risk-managed strategies that can be measured, stress-tested and improved.
+
+### Background
+I started with a BSc in Economics and have since gone deep on the technical side: statistics, stochastic processes, optimization and time-series modeling. I've built that depth through the ARPM program, independent study and the CFA, FRM and CMT programs.
+
+### What I'm building here
+A growing portfolio of applied quant projects, each with reproducible code and a short research write-up:
+- Cross-asset systematic macro strategy (trend, carry, value) with realistic costs and regime attribution
+- Macro nowcaster (growth / inflation / recession) mapped to asset-allocation tilts
+- Market regime detection on cross-asset and macro data
+- Yield-curve decomposition and a rates-based macro signal
+- Portfolio-construction lab (mean-variance, risk parity, HRP)
+
+### Toolbox
+- **Python**: pandas, NumPy, statsmodels, scikit-learn
+- **Currently learning**: C++ for performance-critical and low-latency quant work.
+- **Methods**: time series (ARMA/GARCH), stochastic processes, statistical learning, optimization, backtesting, risk and portfolio construction
+- **Markets**: equities, rates, FX, commodities, cross-asset
+- **Data**: public market and macroeconomic sources (e.g. FRED)
+
+### Credentials
+BSc Economics · Currently Enrolled in CFA Level III candidate - FRM Part II - CMT Level III candidate · ARPM Program 
+
+### Elsewhere
+- LinkedIn: https://www.linkedin.com/in/guillermojosécacici
+- Research notes / live track record: (Upcoming QuantConnect and blog link)
+
+Full right to work across the EU, UK and Switzerland. No visa sponsorship required.
