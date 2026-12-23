@@ -1,6 +1,6 @@
 ## Hi there, I'm Guillermo Cacici
 
-**Aspiring quant researcher and systematic trader.** Building the depth to earn a seat on a quantitative team, and the track record to back it.
+**I´m an aspiring quant researcher and systematic trader.** Building the depth to earn a seat on a quantitative team, and the track record to back it.
 
 This is where I build in the open. Explore the repos for applied quant projects, research notes and work in progress.
 
